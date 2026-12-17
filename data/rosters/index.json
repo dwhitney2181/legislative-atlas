@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-08",
+ "as_of": "2026-12-17",
  "jurisdictions": {
   "AL": {
    "roster": true,
@@ -21,19 +21,19 @@
   },
   "AR": {
    "roster": true,
-   "count": 132,
+   "count": 134,
    "seats": 135,
    "unmatched_districts": 0
   },
   "CA": {
    "roster": true,
-   "count": 118,
+   "count": 120,
    "seats": 120,
    "unmatched_districts": 0
   },
   "CO": {
    "roster": true,
-   "count": 100,
+   "count": 103,
    "seats": 100,
    "unmatched_districts": 0
   },
