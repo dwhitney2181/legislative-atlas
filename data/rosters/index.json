@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-18",
+ "as_of": "2026-12-21",
  "jurisdictions": {
   "AL": {
    "roster": true,
@@ -87,13 +87,13 @@
   },
   "IA": {
    "roster": true,
-   "count": 148,
+   "count": 151,
    "seats": 150,
    "unmatched_districts": 0
   },
   "KS": {
    "roster": true,
-   "count": 165,
+   "count": 164,
    "seats": 165,
    "unmatched_districts": 0
   },
@@ -111,19 +111,19 @@
   },
   "ME": {
    "roster": true,
-   "count": 188,
+   "count": 190,
    "seats": 186,
-   "unmatched_districts": 2
+   "unmatched_districts": 4
   },
   "MD": {
    "roster": true,
-   "count": 188,
+   "count": 192,
    "seats": 188,
    "unmatched_districts": 0
   },
   "MA": {
    "roster": true,
-   "count": 197,
+   "count": 199,
    "seats": 200,
    "unmatched_districts": 0
   },
