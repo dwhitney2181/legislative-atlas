@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-21",
+ "as_of": "2026-12-22",
  "jurisdictions": {
   "AL": {
    "roster": true,
@@ -129,31 +129,31 @@
   },
   "MI": {
    "roster": true,
-   "count": 148,
+   "count": 158,
    "seats": 148,
    "unmatched_districts": 0
   },
   "MN": {
    "roster": true,
-   "count": 200,
+   "count": 204,
    "seats": 201,
    "unmatched_districts": 0
   },
   "MS": {
    "roster": true,
-   "count": 171,
+   "count": 173,
    "seats": 174,
    "unmatched_districts": 0
   },
   "MO": {
    "roster": true,
-   "count": 188,
+   "count": 194,
    "seats": 197,
    "unmatched_districts": 0
   },
   "MT": {
    "roster": true,
-   "count": 150,
+   "count": 162,
    "seats": 150,
    "unmatched_districts": 0
   },
@@ -171,7 +171,7 @@
   },
   "NH": {
    "roster": true,
-   "count": 406,
+   "count": 409,
    "seats": 424,
    "unmatched_districts": 8
   },
@@ -183,7 +183,7 @@
   },
   "NM": {
    "roster": true,
-   "count": 109,
+   "count": 111,
    "seats": 112,
    "unmatched_districts": 0
   },
