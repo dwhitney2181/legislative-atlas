@@ -171,7 +171,7 @@
   },
   "NH": {
    "roster": true,
-   "count": 409,
+   "count": 424,
    "seats": 424,
    "unmatched_districts": 8
   },
@@ -189,7 +189,7 @@
   },
   "NY": {
    "roster": true,
-   "count": 212,
+   "count": 211,
    "seats": 213,
    "unmatched_districts": 0
   },
@@ -207,7 +207,7 @@
   },
   "OH": {
    "roster": true,
-   "count": 130,
+   "count": 131,
    "seats": 132,
    "unmatched_districts": 0
   },
@@ -255,7 +255,7 @@
   },
   "TX": {
    "roster": true,
-   "count": 178,
+   "count": 177,
    "seats": 181,
    "unmatched_districts": 0
   },
@@ -285,7 +285,7 @@
   },
   "WV": {
    "roster": true,
-   "count": 134,
+   "count": 133,
    "seats": 134,
    "unmatched_districts": 0
   },
