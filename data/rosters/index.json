@@ -87,7 +87,7 @@
   },
   "IA": {
    "roster": true,
-   "count": 152,
+   "count": 131,
    "seats": 150,
    "unmatched_districts": 0
   },
@@ -99,7 +99,7 @@
   },
   "KY": {
    "roster": true,
-   "count": 138,
+   "count": 116,
    "seats": 138,
    "unmatched_districts": 0
   },
@@ -129,7 +129,7 @@
   },
   "MI": {
    "roster": true,
-   "count": 158,
+   "count": 144,
    "seats": 148,
    "unmatched_districts": 0
   },
@@ -183,19 +183,19 @@
   },
   "NM": {
    "roster": true,
-   "count": 111,
+   "count": 101,
    "seats": 112,
    "unmatched_districts": 0
   },
   "NY": {
    "roster": true,
-   "count": 211,
+   "count": 198,
    "seats": 213,
    "unmatched_districts": 0
   },
   "NC": {
    "roster": true,
-   "count": 169,
+   "count": 149,
    "seats": 170,
    "unmatched_districts": 0
   },
@@ -207,7 +207,7 @@
   },
   "OH": {
    "roster": true,
-   "count": 131,
+   "count": 113,
    "seats": 132,
    "unmatched_districts": 0
   },
@@ -261,7 +261,7 @@
   },
   "UT": {
    "roster": true,
-   "count": 103,
+   "count": 87,
    "seats": 104,
    "unmatched_districts": 0
   },
@@ -279,7 +279,7 @@
   },
   "WA": {
    "roster": true,
-   "count": 147,
+   "count": 146,
    "seats": 147,
    "unmatched_districts": 0
   },
