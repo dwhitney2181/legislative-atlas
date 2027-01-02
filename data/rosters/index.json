@@ -87,7 +87,7 @@
   },
   "IA": {
    "roster": true,
-   "count": 131,
+   "count": 111,
    "seats": 150,
    "unmatched_districts": 0
   },
@@ -129,7 +129,7 @@
   },
   "MI": {
    "roster": true,
-   "count": 144,
+   "count": 132,
    "seats": 148,
    "unmatched_districts": 0
   },
@@ -189,7 +189,7 @@
   },
   "NY": {
    "roster": true,
-   "count": 198,
+   "count": 197,
    "seats": 213,
    "unmatched_districts": 0
   },
@@ -261,7 +261,7 @@
   },
   "UT": {
    "roster": true,
-   "count": 87,
+   "count": 86,
    "seats": 104,
    "unmatched_districts": 0
   },
